@@ -3,7 +3,7 @@
 A static HTML/CSS/JS prototype of the Competitor Radar weekly pulse for Nestlé Vietnam N&H.
 All data is synthetic and built into the JavaScript. There is no backend, build step or API.
 
-Live URL (once deployed): https://nh2-demo.sozolab.tech
+Live URL (once deployed): https://demo-competitor-radar.sozolab.tech
 
 ## Files
 
@@ -47,7 +47,7 @@ Then open http://localhost:4173.
 2. In the repository, open **Settings → Pages**:
    - **Source:** Deploy from a branch
    - **Branch:** `main`, folder `/ (root)`, then **Save**
-   - **Custom domain:** `nh2-demo.sozolab.tech` (already set by the `CNAME` file; check it shows here)
+   - **Custom domain:** `demo-competitor-radar.sozolab.tech` (already set by the `CNAME` file; check it shows here)
 
 ## Connect the subdomain in Cloudflare
 
@@ -55,7 +55,7 @@ In the Cloudflare dashboard, open **sozolab.tech → DNS → Records → Add rec
 
 | Type  | Name       | Target                   | Proxy status           | TTL  |
 |-------|------------|--------------------------|------------------------|------|
-| CNAME | `nh2-demo` | `<owner>.github.io`      | **DNS only** (grey cloud) | Auto |
+| CNAME | `demo-competitor-radar` | `<owner>.github.io` | **DNS only** (grey cloud) | Auto |
 
 `<owner>` is the GitHub user or organization that owns the repository, in lowercase and without the
 repository name. Examples: `duwunaung.github.io` or `sozo-lab-tech.github.io`.
@@ -64,7 +64,7 @@ Then:
 
 1. Back in **Settings → Pages**, wait for the DNS check to pass (usually a few minutes).
 2. Once GitHub has issued the certificate (up to about an hour), tick **Enforce HTTPS**.
-3. Open https://nh2-demo.sozolab.tech.
+3. Open https://demo-competitor-radar.sozolab.tech.
 
 ### Cloudflare proxy (orange cloud)
 
